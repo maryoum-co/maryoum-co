@@ -6,7 +6,7 @@ I'm currently learning how to use my programming skills to build usefull project
 I know js and some of python 
 
 Fun fact :
-I love demon slayer and I am really obssesed about natzuko
+I love demon slayer and I am really obssesed with natzuko
 <!--
 **maryoum-co/maryoum-co** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
